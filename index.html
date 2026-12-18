@@ -1,0 +1,156 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><title>我们的咖啡豆</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#342c25;font:14px/1.55 "Microsoft YaHei",sans-serif}main,header,footer{width:min(1130px,92%);margin:auto}header,footer,.row,nav,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px}header{height:84px}strong{font-size:23px;letter-spacing:2px}small{font: bold 11px Georgia;letter-spacing:2px}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #dedad0;border-radius:10px;padding:10px 15px;min-width:0}button{cursor:pointer;font-weight:600}button:hover{filter:brightness(.94)}button:disabled{opacity:.45;cursor:default}.primary{background:#254d3d;color:white;border-color:transparent}.plain{background:transparent;border:none;padding:8px;color:#71695e}.hero{background:#eae6d6;border-radius:22px;position:relative;overflow:hidden;padding:29px 4%}.hero svg{position:absolute;right:0;bottom:0;height:100%;width:52%}.hero div,h1{position:relative}h1{font: bold 36px Georgia,"SimSun",serif;margin:0 0 19px}.stats{display:flex;gap:26px;color:#675e51}.stats span+span{border-left:1px solid #cdc7b6;padding-left:26px}b{font: bold 27px Georgia;color:#2a4939;margin-right:4px}nav{margin:26px 0 18px;flex-wrap:wrap}nav button{border:0;background:transparent;color:#796f63;border-radius:24px;padding:9px 16px}.active{background:#362f27;color:white}#search{width:270px;border-radius:22px;padding-left:20px}#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}article{background:#fffefa;border:1px solid #e7e2d9;border-radius:18px;overflow:hidden;min-width:0}.art{position:relative;display:grid;place-items:center;height:154px}.art svg{height:145px;width:190px}.art button,.art span{position:absolute;top:12px;background:#fffaf0cc;border:none;border-radius:20px;padding:5px 11px;font-size:12px}.art button{right:13px}.art span{left:13px}.info{padding:19px 22px;overflow-wrap:anywhere}h2{margin:0;font-size:20px}.meta,footer{color:#807568;font-size:13px}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}.tags button{background:#f3efe6;border:0;font-size:12px;padding:4px 10px;border-radius:18px;font-weight:400}.stock{border-top:1px dashed #e0dcd1;padding-top:14px}.stock b{font-size:22px}.stock button{color:#23523e;background:#e5efe6;border:none;padding:9px 14px}.bar{height:5px;background:#edeae2;border-radius:5px;margin-top:9px;overflow:hidden}.bar i{display:block;height:100%;background:#598068}.low b,.danger{color:#b04b29}.low i{background:#d78148}footer{margin:24px auto;flex-wrap:wrap}dialog{width:min(455px,95%);border:none;border-radius:20px;padding:25px;color:inherit;background:#fffdf7}dialog::backdrop{background:#201d18aa}label{display:block;margin:12px 0;flex:1;min-width:0}label input,label select{display:block;width:100%;margin-top:4px}.actions{margin-top:20px;justify-content:flex-end}#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#302b24;color:white;padding:12px 22px;border-radius:15px;z-index:3;width:max-content;max-width:90%}p{line-height:1.9}#empty{grid-column:1/-1;text-align:center;padding:55px 0}
+@media(max-width:940px){#grid{grid-template-columns:repeat(2,1fr)}.hero svg{width:40%}.stats{gap:12px}.stats span+span{padding-left:12px}}
+@media(max-width:680px){#grid{grid-template-columns:1fr}small{display:none}.hero svg{width:100%;height:95px}.hero{padding:22px 19px 92px}h1{font-size:28px;margin-bottom:10px}.stats{font-size:12px}b{font-size:21px}nav button{padding:8px 11px}#search{width:100%}header{height:70px}strong{font-size:20px}header button{padding:9px}nav{margin:16px 0}}
+
+.rating{display:flex;align-items:center;justify-content:space-between;color:#97571c;width:100%;font-size:14px;background:transparent;padding:0 0 12px;border:none}.rating b,.review strong{font:600 13px sans-serif}.review{border-top:1px solid #ddd5c7;margin-top:15px;padding-top:14px;overflow-wrap:anywhere}.gold{color:#b8661b}.stars button{font-size:30px;background:transparent;border:0;padding:3px 6px}.photoRow{margin-top:10px;display:flex;align-items:center;gap:12px;background:#f3efe5;border-radius:12px;padding:10px}.photoRow button{padding:6px 10px;margin-top:5px}.photoRow small{display:block;letter-spacing:0}.photoRow img{width:64px;height:76px;object-fit:contain}.pack{height:154px;width:100%;object-fit:contain;cursor:zoom-in;background:#eeeade}textarea{display:block;width:100%;padding:10px;border-radius:10px;border:1px solid #dedad0;font:inherit}#viewer{width:min(860px,96%);padding:12px}#bigPhoto{object-fit:contain;width:100%;max-height:76vh;display:block}#box{max-height:92dvh}
+header strong{font-size:20px;letter-spacing:0}@media(max-width:560px){header strong{font-size:16px;white-space:nowrap}header svg{display:none}header button{font-size:13px;padding:8px 6px}header{gap:3px}}@media(max-width:355px){header{flex-wrap:wrap;height:auto;padding:10px 0}}</style>
+<div id="shelf"><header><div class="row"><svg width="36" height="38" viewBox="0 0 40 40"><ellipse cx="20" cy="20" rx="14" ry="20" transform="rotate(36 20 20)" fill="#254d3d"/><path d="M31 4C11 14 29 23 9 36" stroke="#faf6ea" stroke-width="3" fill="none"/></svg><strong>我们的咖啡豆</strong><small>OUR BEANS</small></div><div><button class="plain" onclick="about.showModal()">作品介绍</button> <button class="primary" onclick="edit()">＋ 添加豆子</button></div></header>
+<main><section class="hero">
+<svg viewBox="0 0 560 200" preserveAspectRatio="none" aria-hidden="true">
+<circle cx="344" cy="83" r="59" fill="#eaa361"/><path d="M110 156L232 70 284 100 322 85 421 142 560 62V200H110" fill="#a5ae8a"/><path d="M0 200Q130 92 258 138T560 49V200" fill="#758e70"/><path d="M60 200Q180 180 263 143Q430 61 560 157V200" fill="#426754"/><path d="M187 200Q350 144 560 155V200" fill="#244937"/>
+<g fill="none" stroke="#e7dabc" stroke-width="2" opacity=".68"><path d="M204 200Q331 132 414 142M248 200Q351 139 434 147M297 200Q370 150 449 152M355 200Q399 160 480 158M417 200Q448 166 503 163M481 200Q512 173 560 173"/></g>
+<path d="M159 51q9 -2 15 6q4 -9 14 -10M197 32q7 0 12 5q3 -6 11 -7" fill="none" stroke="#395140" stroke-width="2.5"/>
+<g transform="translate(469 16) rotate(22)"><path d="M0 0Q58 65 132 149" stroke="#384332" stroke-width="5" fill="none"/><path fill="#244937" d="M40 48Q-16 53 -38 18Q12 9 40 48M58 68Q31 16 66 -14Q83 32 58 68M96 110Q39 124 0 84Q44 68 96 110M99 111Q78 47 119 25Q128 79 99 111"/><g fill="#c45734"><circle cx="44" cy="53" r="10"/><circle cx="65" cy="81" r="12"/><circle cx="80" cy="70" r="10"/></g></g></svg>
+<h1>咖啡豆库存</h1><div class="stats" id="stats"></div></section>
+<div class="row meta" style="flex-wrap:wrap;margin-top:12px"><span id="who">本机体验版 · 仅保存在当前浏览器，未连接共享库</span></div><nav><div id="filters"></div><input type="search" id="search" placeholder="搜索豆名、产地或风味…" oninput="render()"></nav><div id="grid"></div></main>
+<footer><span id="status"></span><div><button class="plain" id="clearDemo" onclick="removeDemo()">清除示例</button><button class="plain" onclick="backup()">导出备份</button><button class="plain" id="import" onclick="file.click()">导入备份</button><input hidden type="file" id="file" accept=".json"></div></footer>
+<dialog id="about"><h2>今天想喝什么？</h2><p>嗨，ENFP！假如今天的心情是一种味道，你会选明亮的柑橘，还是温暖的巧克力？</p><p>我做了一个小小的咖啡豆收藏馆。每袋豆子都有自己的包装和风味标签，点一下喜欢的味道，就能找到今晚想冲的那一袋。</p><p>设计时我想把最常做的两件事放在手边。买豆时记下日期和味道，冲完后点「冲一杯」扣掉用量。剩下 30 克以内，进度条会变成橙色，提醒你趁早享用。</p><p>试试搜「茉莉」，冲掉 15 克，再看看还有多少豆子。</p><button class="primary" onclick="about.close()">去挑一袋</button></dialog>
+<dialog id="box"><form id="form"></form></dialog><div hidden id="toast" role="status"></div>
+</div><dialog id="viewer"><img id="bigPhoto" alt="咖啡豆包装大图"><form method="dialog"><button>关闭</button></form></dialog><script>
+let admin=true,nickname='我';
+const $=id=>document.getElementById(id),key='beanIsle.v1',date=(days=0)=>{let d=new Date();d.setDate(d.getDate()-days);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
+const seed=[['耶加雪菲','埃塞俄比亚','浅烘焙','水洗','茉莉 柑橘 蜂蜜',165,250],['粉红波旁','哥伦比亚','浅烘焙','日晒','草莓 白桃 红糖',90,150],['曼特宁','印度尼西亚','深烘焙','湿刨','黑巧克力 松木 坚果',25,200],['花蝴蝶','巴拿马','中浅烘焙','水洗','茉莉 佛手柑 红茶',125,200],['黄波旁','巴西','中烘焙','蜜处理','榛子 巧克力 焦糖',180,250],['奇里尼亚加','肯尼亚','中浅烘焙','水洗','黑加仑 乌梅 西柚',0,150]].map(([name,origin,roast,method,tags,left,total],i)=>({name,origin,roast,method,tags,left,total,date:date(i*5+1),color:i,demo:true}));
+let beans=seed,mode=0,timer,blocked=false;
+function valid(a){return Array.isArray(a)&&a.every(x=>x&&(!x.photo||typeof x.photo==='string'&&(/^[-a-f0-9]{36}$/.test(x.photo)||/^data:image\/jpeg;base64,[a-zA-Z0-9+/=]+$/.test(x.photo)))&&(x.reviews===undefined||Array.isArray(x.reviews)&&x.reviews.every(v=>v&&Number.isInteger(v.stars)&&v.stars>=1&&v.stars<=5&&['author','date','note','id'].every(k=>typeof v[k]==='string'&&v[k].length<=500)))&&['name','origin','roast','method','tags','date'].every(k=>typeof x[k]=='string')&&x.name.trim()&&/^\d{4}-\d\d-\d\d$/.test(x.date)&&Number.isFinite(x.left)&&Number.isFinite(x.total)&&x.left>=0&&x.total>0&&x.left<=x.total&&Number.isInteger(x.color)&&x.color>=0&&x.color<6)}
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),round=n=>Math.round(n*10)/10;
+function art(i){let [bg,c]=[['#dae6d8','#38664f'],['#f4ded6','#b95443'],['#f1e1bf','#91572c'],['#e3dfed','#77618c'],['#e8dfd1','#65513d'],['#d8e7e8','#386373']][i];return '<div class="art" style="background:'+bg+'">'+`<svg viewBox="0 0 190 150"><ellipse cx="95" cy="137" rx="61" ry="6" fill="#473623" opacity=".13"/><g transform="rotate(-5 95 75)"><path d="M49 12H137L142 130L131 137H45Z" fill="${c}"/><path d="M137 12L148 128L131 137Z" fill="#201610" opacity=".27"/><path d="M49 19H137M49 23H137M46 130H131" stroke="#fff" opacity=".35"/><rect x="59" y="36" width="67" height="82" rx="2" fill="#fff5dc"/><text x="92" y="51" font-size="9" font-family="Georgia" font-weight="bold" text-anchor="middle" fill="${c}">OUR BEANS</text><circle cx="93" cy="76" r="16" fill="#e9a552"/><path d="M63 93L82 69L98 86L112 74L122 93Z" fill="${c}"/><path d="M63 96Q91 73 122 96" fill="#312f23" opacity=".55"/><text x="92" y="110" font-size="8" text-anchor="middle" fill="${c}">Nº 0${i+1}</text></g></svg>`}
+let rev=-1,busy=false,db;
+beans=[];
+function openShelf(){
+let req=indexedDB.open('coffee-beans-pages-v1',1)
+req.onupgradeneeded=()=>req.result.createObjectStore('shelf')
+req.onerror=()=>alert('请允许浏览器存储后重试')
+req.onsuccess=()=>{
+ db=req.result
+ let read=db.transaction('shelf').objectStore('shelf').get(1)
+ read.onsuccess=()=>{beans=read.result?.beans??seed;rev=read.result?.rev??0;render()}
+}
+}
+async function api(body){
+return new Promise((ok,fail)=>{
+ const tx=db.transaction('shelf','readwrite'),st=tx.objectStore('shelf'),read=st.get(1)
+ let conflict=false
+ read.onsuccess=()=>{if((read.result?.rev??0)!==body.rev){conflict=true;return}
+ st.put({rev:body.rev+1,beans:body.beans},1)}
+ tx.oncomplete=()=>ok(conflict?{conflict:true}:{rev:body.rev+1});tx.onabort=()=>fail(tx.error)
+})
+}
+const low=x=>x.left>0&&x.left<=30,split=s=>s.split(/[\s,，、]+/).filter(Boolean);
+function render(){
+let q=$('search').value.trim().toLowerCase(),sum=round(beans.reduce((s,x)=>s+x.left,0));
+$('stats').innerHTML=`<span>收藏<br><b>${beans.length}</b>袋</span><span>总库存<br><b>${sum}</b>g</span><span>低库存<br><b>${beans.filter(low).length}</b>袋</span>`;
+$('filters').innerHTML=['全部','有库存','低库存','已喝完'].map((n,i)=>`<button class="${mode===i?'active':''}" onclick="mode=${i};render()">${n}</button>`).join('');
+$('grid').innerHTML=beans.map((x,i)=>{
+if(![true,x.left>0,low(x),!x.left][mode]||![x.name,x.origin,x.tags,x.method,x.roast].join(' ').toLowerCase().includes(q))return '';
+return `<article>${x.photo?'<div class="art"><img class="pack" alt="包装照片 · 点击放大" data-index="'+i+'" onclick="enlarge(this)">':art(x.color)}<span>${esc(x.roast)}</span><button onclick="edit(${i})">编辑</button></div><div class="info"><h2>${esc(x.name)}</h2><div class="meta">${esc(x.origin)} · ${esc(x.method)} · ${x.date.replaceAll('-','.')} 购入</div><div class="tags">${split(x.tags).map(t=>'<button onclick="pick(this.textContent)">'+esc(t)+'</button>').join('')||'暂未记录风味'}</div>${ratings(x,i)}<div class="row stock ${low(x)?'low':''}"><div style="flex:1"><b>${x.left}</b> / ${x.total} g ${low(x)?' · 余量低':''}<div class="bar"><i style="width:${100*x.left/x.total}%"></i></div></div><button ${x.left?'':'disabled'} onclick="brew(${i})">${x.left?'冲一杯':'已喝完'}</button></div></div></article>`}).join('')||'<div id="empty">没有找到豆子<br><button class="plain" onclick="pick(\'\')">查看全部</button></div>';
+document.querySelectorAll('.pack').forEach(el=>fillImage(el,beans[el.dataset.index].photo));$('clearDemo').hidden=!admin||!beans.some(x=>x.demo);
+$('status').textContent=blocked?'本地存储读取异常，请及时导出备份':'本机保存 · 备份包含本机照片 · 低库存 ≤ 30 g'+($('clearDemo').hidden?'':' · 含示例数据');
+}
+function pick(t=''){mode=0;$('search').value=t;render()}
+function notice(t){$('toast').textContent=t;$('toast').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('toast').hidden=true,3500)}
+async function commit(a,msg,reset=false){
+if(busy)return;
+if(rev<0)return alert('请等待共享数据加载完成后再试');
+if(!valid(a))return alert('请检查名称和库存，剩余量不能超过购入量。');
+busy=true;
+try{
+let result=await api({beans:a,rev});
+if(result.conflict){alert('其他标签页已更新收藏，本次修改没有保存。请查看最新记录后重试。');$('box').close();busy=false;location.reload();return}
+rev=result.rev;beans=a;$('box').close();reset?pick():render();notice(msg)
+}catch{alert('保存失败，请检查浏览器可用空间。')}finally{busy=false}
+}
+function modal(title,body,submit,extra='',label='保存'){
+$('form').innerHTML='<h2>'+esc(title)+'</h2>'+body+'<div class="actions">'+extra+'<button type="button" onclick="document.getElementById(\'box\').close()">取消</button><button class="primary">'+label+'</button></div>';
+$('form').onsubmit=e=>{e.preventDefault();submit(Object.fromEntries(new FormData(e.target)))};
+$('box').showModal()}
+function field(k,title,v,type='text',attr='required'){return `<label>${title}<input name="${k}" type="${type}" value="${esc(v)}" ${attr}></label>`}
+const reviewer=localStorage.getItem('isle-reviewer')||crypto.randomUUID()
+localStorage.setItem('isle-reviewer',reviewer)
+function ratings(x,i){
+const list=x.reviews||[],n=list.length
+return '<button class="rating" onclick="rate('+i+')">'+(n?'★ '+(list.reduce((s,v)=>s+v.stars,0)/n).toFixed(1)+' · '+n+' 条评价':'☆ 暂无评价')+'<b>查看 / 评价 ›</b></button>'
+}
+function rate(i){
+const x=beans[i],list=x.reviews||[],mine=list.find(v=>v.id===reviewer)
+let score=mine?.stars||0
+const history=list.map(v=>'<section class="review"><strong>'+esc(v.author)+'</strong> · '+esc(v.date)+'<div class="gold">'+ '★'.repeat(v.stars)+'</div><div style="white-space:pre-wrap">'+esc(v.note)+'</div></section>').join('')
+modal(x.name+' · 评价','<div class="stars">'+[1,2,3,4,5].map(n=>'<button type="button" aria-label="'+n+' 星">★</button>').join('')+'</div>'+field('author','昵称',mine?.author||localStorage.getItem('isle-author')||('我'),'text','required maxlength="20"')+'<label>品尝感受<textarea name="note" maxlength="500" rows="3" placeholder="入口的酸甜、口感和余韵…">'+esc(mine?.note||'')+'</textarea></label><div class="meta">每个浏览器可为这袋豆子保留一条评价。</div>',v=>{
+if(!score||!v.author.trim())return alert('请选择星级并填写昵称')
+localStorage.setItem('isle-author',v.author.trim())
+let reviews=[{id:reviewer,author:v.author.trim(),stars:score,note:v.note.trim(),date:date()},...list.filter(t=>t.id!==reviewer)]
+let a=beans.slice();a[i]={...x,reviews};commit(a,'评价已保存')
+},mine?'<button type="button" class="plain danger" id="dropReview">撤回</button>':'',mine?'更新评价':'发表评价')
+const stars=[...document.querySelectorAll('.stars button')]
+function paint(){stars.forEach((s,k)=>{s.style.color=k<score?'#bb6b1e':'#cdc7b6';s.setAttribute('aria-pressed',k<score)})}
+stars.forEach((s,k)=>s.onclick=()=>{score=k+1;paint()});paint()
+if(mine)$('dropReview').onclick=()=>{if(confirm('撤回你的评价？')){let a=beans.slice();a[i]={...x,reviews:list.filter(v=>v.id!==reviewer)};commit(a,'已撤回')}}
+$('form').insertAdjacentHTML('beforeend',history)
+}
+function fillImage(el,id){if(id.startsWith('data:image/jpeg;base64,'))el.src=id;else el.alt='备份未附照片'}
+function photoField(){return '<div class="photoRow"><img hidden id="thumb" alt="包装预览"><div>包装照片（选填）<div><button type="button" id="snap">拍照</button> <button type="button" id="choose">上传图片</button> <button type="button" hidden class="plain" id="removePic">移除</button></div><small id="picHint"></small></div></div><input hidden type="file" id="cam" accept="image/*" capture="environment"><input hidden type="file" id="gallery" accept="image/*">'}
+function setupPhoto(state){
+const thumb=$('thumb'),hint=$('picHint'),save=$('form').querySelector('.primary')
+function show(on){thumb.hidden=!on;$('removePic').hidden=!on}
+show(!!state.photo)
+if(state.photo){fillImage(thumb,state.photo)}
+$('snap').onclick=()=>$('cam').click()
+$('choose').onclick=()=>$('gallery').click()
+$('removePic').onclick=()=>{state.photo='';state.blob=null;thumb.dataset.photo='';thumb.removeAttribute('src');show(false);hint.textContent=''}
+$('cam').onchange=$('gallery').onchange=async e=>{
+const f=e.target.files[0];if(!f)return;e.target.value=''
+if(f.size>25000000)return alert('请选择 25 MB 以内的照片')
+save.disabled=state.processing=true;hint.textContent='正在处理…'
+const url=URL.createObjectURL(f)
+try{
+let im=new Image();im.src=url;await im.decode()
+let c=document.createElement('canvas'),k=Math.min(1,1500/Math.max(im.naturalWidth,im.naturalHeight))
+c.width=Math.max(1,Math.round(im.naturalWidth*k));c.height=Math.max(1,Math.round(im.naturalHeight*k))
+let ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(im,0,0,c.width,c.height)
+let blob=await new Promise(resolve=>c.toBlob(resolve,'image/jpeg',.82))
+if(!blob||blob.size>3000000)throw Error()
+state.blob=blob;thumb.dataset.photo='';thumb.src=URL.createObjectURL(blob);show(true);hint.textContent='保存后显示'
+}catch{hint.textContent='无法读取，请改用 JPG 或 PNG'}finally{URL.revokeObjectURL(url);save.disabled=state.processing=false}
+}
+}
+async function uploadPic(state){
+if(!state.blob)return
+state.photo=await new Promise((ok,fail)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=fail;r.readAsDataURL(state.blob)})
+state.blob=null
+}
+function enlarge(img){if(!img.src)return;$('bigPhoto').src=img.src;$('viewer').showModal()}
+
+function edit(i){if(rev<0||busy)return notice("请等待同步完成");
+let x=beans[i]||{name:'',origin:'',method:'',date:date(),roast:'中烘焙',tags:'',total:250,left:250,color:beans.length%6};
+let state={photo:x.photo||''};modal(i==null?'添加豆子':'编辑豆子',photoField()+field('name','豆名',x.name)+
+'<div class="row">'+field('origin','产地',x.origin)+field('method','处理法',x.method,'text','placeholder="如 水洗"')+'</div><div class="row"><label>烘焙度<select name="roast">'+['浅烘焙','中浅烘焙','中烘焙','中深烘焙','深烘焙'].map(r=>'<option '+(r===x.roast?'selected':'')+'>'+r+'</option>').join('')+'</select></label>'+field('date','购买日期',x.date,'date','required max="'+date()+'"')+'</div><div class="row">'+field('total','购入量 (g)',x.total,'number','required min="0.1" step="0.1"')+field('left','剩余量 (g)',x.left,'number','required min="0" step="0.1"')+'</div>'+field('tags','风味（用空格或逗号分隔）',x.tags,'text','placeholder="如 茉莉、柑橘"'),async v=>{
+if(state.processing||busy)return;
+if(+v.left>+v.total||!v.name.trim())return alert('请检查豆名和库存');
+const save=$('form').querySelector('.primary');
+if(state.blob){
+busy=true;save.disabled=true;save.textContent='上传中…';
+try{await uploadPic(state)}catch{return alert('照片保存失败，请重试')}finally{busy=false;save.disabled=false;save.textContent='保存'}
+if(!save.isConnected||!$('box').open)return
+}
+let a=beans.slice(),y={...v,photo:state.photo,reviews:x.reviews||[],name:v.name.trim(),method:v.method.trim()||'处理法未知',color:x.color,total:+v.total,left:+v.left,demo:false};
+if(i==null)a.unshift(y);else a[i]=y;commit(a,'已保存 '+y.name,true)},i==null||!admin?'':'<button type="button" class="plain danger" style="margin-right:auto" onclick="del('+i+')">删除</button>');
+setupPhoto(state);let f=$('form').elements;if(i==null)f.total.oninput=()=>f.left.value=f.total.value}
+function del(i){if(confirm('删除「'+beans[i].name+'」？'))commit(beans.filter((_,j)=>i!==j),'已删除')}
+function removeDemo(){if(confirm('清除所有未经编辑的示例豆？自己添加和编辑过的记录会保留。'))commit(beans.filter(x=>!x.demo),'已清除示例',true)}
+function brew(i){let x=beans[i];modal(x.name,'<p>当前剩余 '+x.left+' g</p>'+field('use','本次用量 (g)',Math.min(15,x.left),'number','required min="0.1" step="0.1" max="'+x.left+'"'),v=>{
+let a=beans.slice(),left=round(x.left-v.use);a[i]={...x,left};commit(a,'已扣除 '+v.use+' g，剩余 '+left+' g')},'','确认扣减')}
+function backup(){let a=document.createElement('a');a.download='我们的咖啡豆-'+date()+'.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(beans,null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+$('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;e.target.value='';try{let a=JSON.parse(await f.text());if(!valid(a))throw Error();if(confirm('用备份中的 '+a.length+' 袋豆子追加到本机收藏（重复导入会产生重复记录）？'))commit([...a,...beans],'已导入备份',true)}catch{alert('无法识别备份，请选择我们的咖啡豆导出的 JSON 文件。')}};
+openShelf()
+</script></html>
