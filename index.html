@@ -5,8 +5,8 @@
 @media(max-width:680px){#grid{grid-template-columns:1fr}small{display:none}.hero svg{width:100%;height:95px}.hero{padding:22px 19px 92px}h1{font-size:28px;margin-bottom:10px}.stats{font-size:12px}b{font-size:21px}nav button{padding:8px 11px}#search{width:100%}header{height:70px}strong{font-size:20px}header button{padding:9px}nav{margin:16px 0}}
 
 .rating{display:flex;align-items:center;justify-content:space-between;color:#97571c;width:100%;font-size:14px;background:transparent;padding:0 0 12px;border:none}.rating b,.review strong{font:600 13px sans-serif}.review{border-top:1px solid #ddd5c7;margin-top:15px;padding-top:14px;overflow-wrap:anywhere}.gold{color:#b8661b}.stars button{font-size:30px;background:transparent;border:0;padding:3px 6px}.photoRow{margin-top:10px;display:flex;align-items:center;gap:12px;background:#f3efe5;border-radius:12px;padding:10px}.photoRow button{padding:6px 10px;margin-top:5px}.photoRow small{display:block;letter-spacing:0}.photoRow img{width:64px;height:76px;object-fit:contain}.pack{height:154px;width:100%;object-fit:contain;cursor:zoom-in;background:#eeeade}textarea{display:block;width:100%;padding:10px;border-radius:10px;border:1px solid #dedad0;font:inherit}#viewer{width:min(860px,96%);padding:12px}#bigPhoto{object-fit:contain;width:100%;max-height:76vh;display:block}#box{max-height:92dvh}
-header strong{font-size:20px;letter-spacing:0}@media(max-width:560px){header strong{font-size:16px;white-space:nowrap}header svg{display:none}header button{font-size:13px;padding:8px 6px}header{gap:3px}}@media(max-width:355px){header{flex-wrap:wrap;height:auto;padding:10px 0}}.cupLink{background:none;border:0;padding:6px 0;color:#526756;font-size:13px;width:100%;text-align:left;display:flex;justify-content:space-between}.cupItem{overflow-wrap:anywhere;padding:14px 0;border-top:1px solid #deded3}.cupItem p{white-space:pre-wrap;margin:6px 0}.cupItem button{margin:6px 4px 0 0}.cupItem small{display:block;color:#626c61;margin:4px 0}#box{max-height:88dvh;overflow:auto}</style>
-<div id="shelf"><header><div class="row"><svg width="36" height="38" viewBox="0 0 40 40"><ellipse cx="20" cy="20" rx="14" ry="20" transform="rotate(36 20 20)" fill="#254d3d"/><path d="M31 4C11 14 29 23 9 36" stroke="#faf6ea" stroke-width="3" fill="none"/></svg><strong>我们的咖啡豆</strong><small>OUR BEANS</small></div><div><button class="plain" onclick="about.showModal()">作品介绍</button> <button class="primary" onclick="edit()">＋ 添加豆子</button></div></header>
+header strong{font-size:20px;letter-spacing:0}@media(max-width:560px){header strong{font-size:16px;white-space:nowrap}header svg{display:none}header button{font-size:13px;padding:8px 6px}header{gap:3px}}@media(max-width:355px){header{flex-wrap:wrap;height:auto;padding:10px 0}}#shelf.waiting :is(main>div,nav,footer,header .primary){display:none!important}#welcome{margin:24px auto;padding:24px;background:#fffdf7;border:1px solid #deded3;border-radius:20px;max-width:620px}#welcome p{line-height:1.8;color:#516052}#welcome button{margin:4px}#welcome h2{margin:0}.cupLink{background:none;border:0;padding:6px 0;color:#526756;font-size:13px;width:100%;text-align:left;display:flex;justify-content:space-between}.cupItem{overflow-wrap:anywhere;padding:14px 0;border-top:1px solid #deded3}.cupItem p{white-space:pre-wrap;margin:6px 0}.cupItem button{margin:6px 4px 0 0}.cupItem small{display:block;color:#626c61;margin:4px 0}#box{max-height:88dvh;overflow:auto}</style>
+<div id="shelf" class="waiting"><header><div class="row"><svg width="36" height="38" viewBox="0 0 40 40"><ellipse cx="20" cy="20" rx="14" ry="20" transform="rotate(36 20 20)" fill="#254d3d"/><path d="M31 4C11 14 29 23 9 36" stroke="#faf6ea" stroke-width="3" fill="none"/></svg><strong>我们的咖啡豆</strong><small>OUR BEANS</small></div><div><button class="plain" onclick="about.showModal()">作品介绍</button> <button class="primary" onclick="edit()">＋ 添加豆子</button></div></header>
 <main><section class="hero">
 <svg viewBox="0 0 560 200" preserveAspectRatio="none" aria-hidden="true">
 <circle cx="344" cy="83" r="59" fill="#eaa361"/><path d="M110 156L232 70 284 100 322 85 421 142 560 62V200H110" fill="#a5ae8a"/><path d="M0 200Q130 92 258 138T560 49V200" fill="#758e70"/><path d="M60 200Q180 180 263 143Q430 61 560 157V200" fill="#426754"/><path d="M187 200Q350 144 560 155V200" fill="#244937"/>
@@ -14,6 +14,7 @@ header strong{font-size:20px;letter-spacing:0}@media(max-width:560px){header str
 <path d="M159 51q9 -2 15 6q4 -9 14 -10M197 32q7 0 12 5q3 -6 11 -7" fill="none" stroke="#395140" stroke-width="2.5"/>
 <g transform="translate(469 16) rotate(22)"><path d="M0 0Q58 65 132 149" stroke="#384332" stroke-width="5" fill="none"/><path fill="#244937" d="M40 48Q-16 53 -38 18Q12 9 40 48M58 68Q31 16 66 -14Q83 32 58 68M96 110Q39 124 0 84Q44 68 96 110M99 111Q78 47 119 25Q128 79 99 111"/><g fill="#c45734"><circle cx="44" cy="53" r="10"/><circle cx="65" cy="81" r="12"/><circle cx="80" cy="70" r="10"/></g></g></svg>
 <h1>咖啡豆库存</h1><div class="stats" id="stats"></div></section>
+<section id="welcome" hidden></section>
 <div class="row meta" style="flex-wrap:wrap;margin-top:12px"><span id="who">正在加载收藏…</span><div><button class="plain" hidden id="refresh" onclick="refreshRoom(true)">刷新</button><button id="roomCtl" onclick="manage()">一起管理</button></div></div><nav><div id="filters"></div><input type="search" id="search" placeholder="搜索豆名、产地或风味…" oninput="render()"></nav><div id="grid"></div></main>
 <footer><span id="status"></span><div><button class="plain" id="clearDemo" onclick="removeDemo()">清除示例</button><button class="plain" onclick="backup()">导出备份</button><button class="plain" id="import" onclick="file.click()">导入备份</button><input hidden type="file" id="file" accept=".json"></div></footer>
 <dialog id="about"><h2>今天想喝什么？</h2><p>嗨，ENFP！假如今天的心情是一种味道，你会选明亮的柑橘，还是温暖的巧克力？</p><p>我做了一个小小的咖啡豆收藏馆。每袋豆子都有自己的包装和风味标签，点一下喜欢的味道，就能找到今晚想冲的那一袋。</p><p>设计时我想把最常做的两件事放在手边。买豆时记下日期和味道，冲完后点「冲一杯」扣掉用量。剩下 30 克以内，进度条会变成橙色，提醒你趁早享用。</p><p>试试搜「茉莉」，冲掉 15 克，再看看还有多少豆子。</p><button class="primary" onclick="about.close()">去挑一袋</button></dialog>
@@ -21,7 +22,7 @@ header strong{font-size:20px;letter-spacing:0}@media(max-width:560px){header str
 </div><dialog id="viewer"><img id="bigPhoto" alt="咖啡豆包装大图"><form method="dialog"><button>关闭</button></form></dialog><script>
 let admin=true,nickname='我';
 const $=id=>document.getElementById(id),key='beanIsle.v1',date=(days=0)=>{let d=new Date();d.setDate(d.getDate()-days);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
-const seed=[['耶加雪菲','埃塞俄比亚','浅烘焙','水洗','茉莉 柑橘 蜂蜜',165,250],['粉红波旁','哥伦比亚','浅烘焙','日晒','草莓 白桃 红糖',90,150],['曼特宁','印度尼西亚','深烘焙','湿刨','黑巧克力 松木 坚果',25,200],['花蝴蝶','巴拿马','中浅烘焙','水洗','茉莉 佛手柑 红茶',125,200],['黄波旁','巴西','中烘焙','蜜处理','榛子 巧克力 焦糖',180,250],['奇里尼亚加','肯尼亚','中浅烘焙','水洗','黑加仑 乌梅 西柚',0,150]].map(([name,origin,roast,method,tags,left,total],i)=>({name,origin,roast,method,tags,left,total,date:date(i*5+1),color:i,demo:true}));
+const seed=[];
 let beans=seed,mode=0,timer,blocked=false;
 function valid(a){return Array.isArray(a)&&a.every(x=>x&&validCups(x)&&(!x.photo||typeof x.photo==='string'&&(/^[-a-f0-9]{36}$/.test(x.photo)||/^data:image\/jpeg;base64,[a-zA-Z0-9+/=]+$/.test(x.photo)))&&(x.reviews===undefined||Array.isArray(x.reviews)&&x.reviews.every(v=>v&&Number.isInteger(v.stars)&&v.stars>=1&&v.stars<=5&&['author','date','note','id'].every(k=>typeof v[k]==='string'&&v[k].length<=500)))&&['name','origin','roast','method','tags','date'].every(k=>typeof x[k]=='string')&&x.name.trim()&&/^\d{4}-\d\d-\d\d$/.test(x.date)&&Number.isFinite(x.left)&&Number.isFinite(x.total)&&x.left>=0&&x.total>0&&x.left<=x.total&&Number.isInteger(x.color)&&x.color>=0&&x.color<6)}
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),round=n=>Math.round(n*10)/10;
@@ -206,6 +207,8 @@ async function rpc(c,known=-1,changes=null,rotate=false){
  return await r.json()
 }
 function markRoom(){
+ $('shelf').className=''
+ $('welcome').hidden=true
  $('who').textContent=room?(admin?'共享收藏 · 管理员':'共享收藏 · 同伴')+' · 已同步 '+new Date().toLocaleTimeString():'本机收藏 · 仅保存在此浏览器'
  $('roomCtl').textContent=room?'共享管理':'一起管理'
  $('import').hidden=!!room&&!admin
@@ -246,7 +249,7 @@ function useLocal(){
 }
 function joinBox(){
  modal('加入共享收藏','<p>请粘贴可信同伴发来的完整邀请链接。加入后会保留原有本机收藏。</p>'+field('link','邀请链接','','password'),async v=>{
- try{await connect(v.link.trim().split('#coffee=').pop())}catch(e){alert(e.message);markRoom()}
+ try{await connect(v.link.trim().split('#coffee=').pop())}catch(e){alert(e.message);if(!$('welcome').hidden)return;markRoom()}
  },'','加入')
 }
 function copyInvite(){
@@ -285,15 +288,33 @@ function manage(){
 }
 function refreshExit(){useLocal()}
 function resumeOwner(){connect(localStorage.getItem(cloudKey+'.admin')).catch(e=>alert(e.message))}
+function localView(){
+ localStorage.setItem(cloudKey+'.local','1')
+ markRoom();render()
+}
+let retryCode=''
+function welcome(failed=false){
+ $('shelf').className='waiting'
+ $('welcome').hidden=false
+ $('welcome').innerHTML='<h2>'+(failed?'共享收藏暂未连接':'打开共享收藏')+'</h2><p>'+(failed?'请检查网络后重试。如果邀请已重置，请使用最新链接。':'这个浏览器还没有加入。请在原浏览器打开「共享管理」，复制邀请链接，在这里粘贴。首次加入后，本浏览器会自动记住，无需登录。')+'</p>'+(failed?'<button class="primary" onclick="retryJoin()">重试连接</button>':'')+'<button class="primary" onclick="joinBox()">粘贴邀请链接</button>'+(localStorage.getItem(cloudKey+'.admin')?'<button onclick="resumeOwner()">回到我的共享库</button>':'')+'<button class="plain" onclick="localView()">'+(beans.length?'查看本机收藏（'+beans.length+' 袋）':'仅在本机使用')+'</button>'
+}
+async function retryJoin(){
+ try{await connect(retryCode)}catch(e){welcome(true)}
+}
 async function begin(){
+ beans=beans.filter(x=>!x.demo||x.reviews?.length||x.cups?.length||x.photo)
  localCopy=beans.slice()
  const link=location.hash.startsWith('#coffee=')?location.hash.slice(8):''
  if(link)history.replaceState(null,'',location.pathname)
- const code=link||localStorage.getItem(cloudKey)
+ const owner=localStorage.getItem(cloudKey+'.admin')
+ const code=link&&owner&&link.split('.')[0]===owner.split('.')[0]?owner:link||localStorage.getItem(cloudKey)
  if(code){
- try{await connect(code);return}catch(e){alert('未能打开共享收藏，当前显示本机数据。'+e.message)}
+ retryCode=code
+ welcome(true)
+ $('welcome').textContent='正在连接共享收藏…'
+ return retryJoin()
  }
- markRoom();render()
+ if(localStorage.getItem(cloudKey+'.local'))localView();else welcome()
 }
 window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#coffee='))location.reload()})
 document.addEventListener('visibilitychange',()=>refreshRoom())
