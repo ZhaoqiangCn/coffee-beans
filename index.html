@@ -5,7 +5,7 @@
 @media(max-width:680px){#grid{grid-template-columns:1fr}small{display:none}.hero svg{width:100%;height:95px}.hero{padding:22px 19px 92px}h1{font-size:28px;margin-bottom:10px}.stats{font-size:12px}b{font-size:21px}nav button{padding:8px 11px}#search{width:100%}header{height:70px}strong{font-size:20px}header button{padding:9px}nav{margin:16px 0}}
 
 .rating{display:flex;align-items:center;justify-content:space-between;color:#97571c;width:100%;font-size:14px;background:transparent;padding:0 0 12px;border:none}.rating b,.review strong{font:600 13px sans-serif}.review{border-top:1px solid #ddd5c7;margin-top:15px;padding-top:14px;overflow-wrap:anywhere}.gold{color:#b8661b}.stars button{font-size:30px;background:transparent;border:0;padding:3px 6px}.photoRow{margin-top:10px;display:flex;align-items:center;gap:12px;background:#f3efe5;border-radius:12px;padding:10px}.photoRow button{padding:6px 10px;margin-top:5px}.photoRow small{display:block;letter-spacing:0}.photoRow img{width:64px;height:76px;object-fit:contain}.pack{height:154px;width:100%;object-fit:contain;cursor:zoom-in;background:#eeeade}textarea{display:block;width:100%;padding:10px;border-radius:10px;border:1px solid #dedad0;font:inherit}#viewer{width:min(860px,96%);padding:12px}#bigPhoto{object-fit:contain;width:100%;max-height:76vh;display:block}#box{max-height:92dvh}
-header strong{font-size:20px;letter-spacing:0}@media(max-width:560px){header strong{font-size:16px;white-space:nowrap}header svg{display:none}header button{font-size:13px;padding:8px 6px}header{gap:3px}}@media(max-width:355px){header{flex-wrap:wrap;height:auto;padding:10px 0}}#shelf.waiting :is(main>div,nav,footer,header .primary){display:none!important}#welcome{margin:24px auto;padding:24px;background:#fffdf7;border:1px solid #deded3;border-radius:20px;max-width:620px}#welcome p{line-height:1.8;color:#516052}#welcome button{margin:4px}#welcome h2{margin:0}.cupLink{background:none;border:0;padding:6px 0;color:#526756;font-size:13px;width:100%;text-align:left;display:flex;justify-content:space-between}.cupItem{overflow-wrap:anywhere;padding:14px 0;border-top:1px solid #deded3}.cupItem p{white-space:pre-wrap;margin:6px 0}.cupItem button{margin:6px 4px 0 0}.cupItem small{display:block;color:#626c61;margin:4px 0}#box{max-height:88dvh;overflow:auto}</style>
+header strong{font-size:20px;letter-spacing:0}@media(max-width:560px){header strong{font-size:16px;white-space:nowrap}header svg{display:none}header button{font-size:13px;padding:8px 6px}header{gap:3px}}@media(max-width:355px){header{flex-wrap:wrap;height:auto;padding:10px 0}}#past{background:#fffdf6;border:1px solid #deded3;border-radius:16px;padding:16px 20px;margin-bottom:18px;color:#254d3d}#past summary{font-weight:700;cursor:pointer}#past p{font-size:14px;line-height:1.6}#pastQuery{width:100%;margin-bottom:10px}#shelf.waiting :is(main>div,nav,footer,header .primary){display:none!important}#welcome{margin:24px auto;padding:24px;background:#fffdf7;border:1px solid #deded3;border-radius:20px;max-width:620px}#welcome p{line-height:1.8;color:#516052}#welcome button{margin:4px}#welcome h2{margin:0}.cupLink{background:none;border:0;padding:6px 0;color:#526756;font-size:13px;width:100%;text-align:left;display:flex;justify-content:space-between}.cupItem{overflow-wrap:anywhere;padding:14px 0;border-top:1px solid #deded3}.cupItem p{white-space:pre-wrap;margin:6px 0}.cupItem button{margin:6px 4px 0 0}.cupItem small{display:block;color:#626c61;margin:4px 0}#box{max-height:88dvh;overflow:auto}</style>
 <div id="shelf" class="waiting"><header><div class="row"><svg width="36" height="38" viewBox="0 0 40 40"><ellipse cx="20" cy="20" rx="14" ry="20" transform="rotate(36 20 20)" fill="#254d3d"/><path d="M31 4C11 14 29 23 9 36" stroke="#faf6ea" stroke-width="3" fill="none"/></svg><strong>我们的咖啡豆</strong><small>OUR BEANS</small></div><div><button class="plain" onclick="about.showModal()">作品介绍</button> <button class="primary" onclick="edit()">＋ 添加豆子</button></div></header>
 <main><section class="hero">
 <svg viewBox="0 0 560 200" preserveAspectRatio="none" aria-hidden="true">
@@ -15,7 +15,7 @@ header strong{font-size:20px;letter-spacing:0}@media(max-width:560px){header str
 <g transform="translate(469 16) rotate(22)"><path d="M0 0Q58 65 132 149" stroke="#384332" stroke-width="5" fill="none"/><path fill="#244937" d="M40 48Q-16 53 -38 18Q12 9 40 48M58 68Q31 16 66 -14Q83 32 58 68M96 110Q39 124 0 84Q44 68 96 110M99 111Q78 47 119 25Q128 79 99 111"/><g fill="#c45734"><circle cx="44" cy="53" r="10"/><circle cx="65" cy="81" r="12"/><circle cx="80" cy="70" r="10"/></g></g></svg>
 <h1>咖啡豆库存</h1><div class="stats" id="stats"></div></section>
 <section id="welcome" hidden></section>
-<div class="row meta" style="flex-wrap:wrap;margin-top:12px"><span id="who">正在加载收藏…</span><div><button class="plain" hidden id="refresh" onclick="refreshRoom(true)">刷新</button><button id="roomCtl" onclick="manage()">一起管理</button></div></div><nav><div id="filters"></div><input type="search" id="search" placeholder="搜索豆名、产地或风味…" oninput="render()"></nav><div id="grid"></div></main>
+<div class="row meta" style="flex-wrap:wrap;margin-top:12px"><span id="who">正在加载收藏…</span><div><button class="plain" hidden id="refresh" onclick="refreshRoom(true)">刷新</button><button id="roomCtl" onclick="manage()">一起管理</button></div></div><nav><div id="filters"></div><input type="search" id="search" placeholder="搜索豆名、产地或风味…" oninput="render()"></nav><details hidden id="past"><summary></summary><p>按聊天日期排列 · 包装克重仅供参考，余量未确认，不计入库存。</p><input type="search" id="pastQuery" placeholder="搜索历史豆款、品牌或风味" oninput="showPast()"><div id="pastRows"></div></details><div id="grid"></div></main>
 <footer><span id="status"></span><div><button class="plain" id="clearDemo" onclick="removeDemo()">清除示例</button><button class="plain" onclick="backup()">导出备份</button><button class="plain" id="import" onclick="file.click()">导入备份</button><input hidden type="file" id="file" accept=".json"></div></footer>
 <dialog id="about"><h2>今天想喝什么？</h2><p>嗨，ENFP！假如今天的心情是一种味道，你会选明亮的柑橘，还是温暖的巧克力？</p><p>我做了一个小小的咖啡豆收藏馆。每袋豆子都有自己的包装和风味标签，点一下喜欢的味道，就能找到今晚想冲的那一袋。</p><p>设计时我想把最常做的两件事放在手边。买豆时记下日期和味道，冲完后点「冲一杯」扣掉用量。剩下 30 克以内，进度条会变成橙色，提醒你趁早享用。</p><p>试试搜「茉莉」，冲掉 15 克，再看看还有多少豆子。</p><button class="primary" onclick="about.close()">去挑一袋</button></dialog>
 <dialog id="box"><form id="form"></form></dialog><div hidden id="toast" role="status"></div>
@@ -206,6 +206,13 @@ async function rpc(c,known=-1,changes=null,rotate=false){
  if(!r.ok)throw Error([401,403].includes(r.status)?'邀请已失效或无权访问':'连接失败，请检查数据库状态及网络')
  return await r.json()
 }
+let pastRows=[]
+function showPast(){
+ const q=$('pastQuery').value.trim().toLowerCase()
+ $('pastRows').innerHTML=pastRows.filter(t=>t.join(' ').toLowerCase().includes(q)).map(([day,brand,name,status,roast,process,taste,note,relation,sku,size,series])=>
+ '<section class="cupItem"><small>'+esc(day)+' · '+esc(status)+'</small><strong>'+esc(brand)+' · '+esc(name)+'</strong><small>'+[sku,series,roast,process,size&&size+' g / 包'].filter(Boolean).map(esc).join(' · ')+'</small>'+
+ (taste?'<p>口感 · '+esc(taste)+'</p>':'')+(note?'<p>'+esc(note)+'</p>':'')+(relation?'<small>'+esc(relation)+'</small>':'')+'</section>').join('')||'<p>没有匹配的历史豆款</p>'
+}
 function markRoom(){
  $('shelf').className=''
  $('welcome').hidden=true
@@ -228,6 +235,12 @@ async function connect(code){
  if(data.admin)localStorage.setItem(cloudKey+'.admin',code)
  room=next;admin=data.admin;reviewer=data.reviewer;rev=data.rev;invite=data.invite||''
  beans=data.beans;ready=true;$('box').close();pick();markRoom()
+ pastRows=Array.isArray(data.archive)?data.archive.filter(Array.isArray).reverse():[]
+ $('past').hidden=!pastRows.length
+ if(pastRows.length){
+ $('past').querySelector('summary').textContent='历史豆库 · '+pastRows.length+' 款'
+ $('pastQuery').value='';showPast()
+ }
  if(admin&&rev===0&&localCopy.some(x=>!x.demo))manage()
  }finally{busy=false}
 }
